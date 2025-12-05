@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "262142196250",
+    "project_id": "mindlink-16409",
+    "storage_bucket": "mindlink-16409.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:262142196250:android:2bb476603069b7f13b2fa3",
+        "android_client_info": {
+          "package_name": "com.example.mindlink20"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "262142196250-qkh4fmqc55u58tqmuugh2bp7etliqpiq.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.mindlink20",
+            "certificate_hash": "3c583e605c3f8a8d91003110072e4dbce31631e1"
+          }
+        },
+        {
+          "client_id": "262142196250-heeemb12d93q66mgse7af3nfurtspjsb.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBp-4RyOWzXf5hhSaXu1Ifm3cySKAH8ci0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "262142196250-heeemb12d93q66mgse7af3nfurtspjsb.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

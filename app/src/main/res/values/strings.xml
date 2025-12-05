@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">MindLink</string>
+
+    <!-- Sign Up -->
+    <string name="sign_up">Sign Up</string>
+    <string name="full_name">Full Name</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+
+    <!-- Sign In -->
+    <string name="sign_in_title">Sign In</string>
+    <string name="email_hint">Enter your email</string>
+    <string name="password_hint">Enter your password</string>
+    <string name="sign_in_button">Sign In</string>
+    <string name="sign_up_prompt">Don`t have an account? Sign up</string>
+    <string name="forgot_password_prompt">Forgot password?</string>
+
+    <!-- Home Fragment -->
+    <string name="home_greeting">Hi there!</string>
+    <string name="home_feeling_prompt">How are you feeling today?</string>
+
+    <!-- Emojis descriptions (meski emoji dihapus) -->
+    <string name="mood_sad">Sad</string>
+    <string name="mood_neutral">Neutral</string>
+    <string name="mood_smiling">Smiling</string>
+    <string name="mood_happy">Happy</string>
+    <string name="mood_very_happy">Very happy</string>
+
+    <!-- Home buttons -->
+    <string name="write_journal">Write a Journal</string>
+    <string name="take_a_questionnaire">Take a Questionnaire</string>
+    <string name="view_tips">View Mental Health Tips</string>
+
+    <!-- Settings Fragment -->
+    <string name="lang_icon_desc">Language icon</string>
+
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="teal_700">#00796B</color>
+    <color name="grey_light">#F5F5F5</color>
+    <color name="bg_cream" />
+    <color name="bg_mint" />
+</resources>
